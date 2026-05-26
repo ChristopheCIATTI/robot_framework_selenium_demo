@@ -23,3 +23,9 @@
 	
 # DEBUG
 	si "py" fonctionne pas ou si c'est qui est deriser, utiler un autre intrepreteur (le votre)
+
+# REPORT
+    les rapport de tests generé sont habituellement a la racine du projet.
+
+# REPORTS
+    des rapports par default sont fournit dans le directory /reports
