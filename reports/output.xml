@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.5 on win32)" generated="2026-05-26T18:13:40.366062" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\CCI\PycharmProjects\astech\tests\tests.robot">
+<test id="s1-t1" name="TC01" line="45">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-26T18:13:40.664803" level="INFO">Opening browser 'Firefox' to base url 'https://www.saucedemo.com'.</msg>
+<msg time="2026-05-26T18:13:43.924275" level="INFO">Cannot capture screenshot because no browser is open.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="FAIL" start="2026-05-26T18:13:40.664494" elapsed="3.259909">Execution terminated by signal</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.924847" elapsed="0.000059"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@id="user-name"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925116" elapsed="0.000030"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@id="password"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925283" elapsed="0.000025"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@id="login-button"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925449" elapsed="0.000025"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="user-name"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925609" elapsed="0.000020"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>//*[@id="user-name"]</arg>
+<arg>${auth_user}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925731" elapsed="0.000016"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="password"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925839" elapsed="0.000017"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<arg>//*[@id="password"]</arg>
+<arg>${auth_password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.925944" elapsed="0.000015"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="login-button"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926324" elapsed="0.000025"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=/html/body/div/div/div/div[2]/div/div/div/div[1]/div[2]/div[2]/div</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926476" elapsed="0.000022"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=/html/body/div/div/div/div[2]/div/div/div/div[2]/div[2]/div[2]/div</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926603" elapsed="0.000017"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926729" elapsed="0.000016"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="add-to-cart-sauce-labs-bike-light"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926847" elapsed="0.000016"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${get_price_sauce-labs-backpack}</var>
+<arg>xpath=/html/body/div/div/div/div[2]/div/div/div/div[1]/div[2]/div[2]/div</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.926964" elapsed="0.000016"/>
+</kw>
+<kw name="Split String" owner="String">
+<var>@{parts}</var>
+<arg>${get_price_sauce-labs-backpack}</arg>
+<arg>$</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927099" elapsed="0.000024"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${get_price_sauce-labs-backpack}</var>
+<arg>${parts}[1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927226" elapsed="0.000021"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${get_price_sauce-labs-backpack}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927392" elapsed="0.000017"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${get_price_sauce-labs-bike-light}</var>
+<arg>xpath=/html/body/div/div/div/div[2]/div/div/div/div[2]/div[2]/div[2]/div</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927494" elapsed="0.000016"/>
+</kw>
+<kw name="Split String" owner="String">
+<var>@{parts}</var>
+<arg>${get_price_sauce-labs-bike-light}</arg>
+<arg>$</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927597" elapsed="0.000017"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${get_price_sauce-labs-bike-light}</var>
+<arg>${parts}[1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927701" elapsed="0.000016"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${get_price_sauce-labs-bike-light}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927812" elapsed="0.000017"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="add-to-cart-sauce-labs-backpack"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.927920" elapsed="0.000016"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="add-to-cart-sauce-labs-bike-light"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928019" elapsed="0.000015"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@id="shopping_cart_container"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928117" elapsed="0.000016"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="shopping_cart_container"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928251" elapsed="0.000016"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=/html/body/div/div/div/div[2]/div/div[1]/div[3]/div[2]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928350" elapsed="0.000016"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="item_0_title_link"]/div</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928450" elapsed="0.000016"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${item_1_quantity}</var>
+<arg>//*[@id="cart_contents_container"]/div/div[1]/div[3]/div[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928553" elapsed="0.000016"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${item_1_quantity}</arg>
+<arg>1</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928833" elapsed="0.000032"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${item_2_quantity}</var>
+<arg>//*[@id="cart_contents_container"]/div/div[1]/div[4]/div[1]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.928973" elapsed="0.000017"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${item_2_quantity}</arg>
+<arg>1</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929081" elapsed="0.000020"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${item_1_price}</var>
+<arg>//*[@id="cart_contents_container"]/div/div[1]/div[3]/div[2]/div[2]/div</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929186" elapsed="0.000016"/>
+</kw>
+<kw name="Split String" owner="String">
+<var>@{parts}</var>
+<arg>${item_1_price}</arg>
+<arg>$</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929321" elapsed="0.000016"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${item_1_price}</var>
+<arg>${parts}[1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929422" elapsed="0.000016"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${item_1_price}</arg>
+<arg>${get_price_sauce-labs-backpack}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929520" elapsed="0.000016"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${item_2_price}</var>
+<arg>//*[@id="cart_contents_container"]/div/div[1]/div[4]/div[2]/div[2]/div</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929650" elapsed="0.000017"/>
+</kw>
+<kw name="Split String" owner="String">
+<var>@{parts}</var>
+<arg>${item_2_price}</arg>
+<arg>$</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929755" elapsed="0.000015"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${item_2_price}</var>
+<arg>${parts}[1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929860" elapsed="0.000016"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${item_2_price}</arg>
+<arg>${get_price_sauce-labs-bike-light}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.929959" elapsed="0.000015"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="checkout"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930058" elapsed="0.000015"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="checkout"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930190" elapsed="0.000016"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="first-name"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930289" elapsed="0.000016"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="last-name"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930385" elapsed="0.000015"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="postal-code"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930481" elapsed="0.000016"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="first-name"]</arg>
+<arg>${customer_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930577" elapsed="0.000016"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="last-name"]</arg>
+<arg>${customer_last_name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930673" elapsed="0.000015"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="postal-code"]</arg>
+<arg>${customer_zip_code}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930770" elapsed="0.000014"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@id="continue"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.930866" elapsed="0.000016"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="continue"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931082" elapsed="0.000025"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${sub_total}</var>
+<arg>${item_1_price} + ${item_2_price}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931223" elapsed="0.000021"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<arg>//*[@class="summary_subtotal_label"]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931354" elapsed="0.000018"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${cart_total}</var>
+<arg>//*[@class="summary_subtotal_label"]</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931472" elapsed="0.000016"/>
+</kw>
+<kw name="Split String" owner="String">
+<var>@{parts}</var>
+<arg>${cart_total}</arg>
+<arg>$</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931575" elapsed="0.000019"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${cart_total}</var>
+<arg>${parts}[1]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931791" elapsed="0.000036"/>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<arg>${cart_total}</arg>
+<arg>${sub_total}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.931973" elapsed="0.000025"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-05-26T18:13:43.932119" elapsed="0.000022"/>
+</kw>
+<status status="FAIL" start="2026-05-26T18:13:40.663676" elapsed="3.268715">Execution terminated by signal</status>
+</test>
+<status status="FAIL" start="2026-05-26T18:13:40.367314" elapsed="3.565639"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="1" skip="0">Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-05-26T18:13:40.367497" level="ERROR">Error in file 'C:\Users\CCI\PycharmProjects\astech\tests\tests.robot' on line 23: Setting variable '/html/body/div/div/div[2]/div[1]/div/div/form/div[1]/input' failed: Invalid variable name '/html/body/div/div/div[2]/div[1]/div/div/form/div[1]/input'.</msg>
+<msg time="2026-05-26T18:13:40.400467" level="WARN">Imported resource file 'C:\Users\CCI\PycharmProjects\astech\resources\setup.resource' is empty.</msg>
+<msg time="2026-05-26T18:13:40.649752" level="WARN">Imported resource file 'C:\Users\CCI\PycharmProjects\astech\resources\steps.resource' is empty.</msg>
+</errors>
+</robot>

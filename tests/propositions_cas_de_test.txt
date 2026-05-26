@@ -1,0 +1,14 @@
+
+# But
+    tester l'authent / portail de login
+
+# Brief
+    tester l'authent / portail de login de facon realiste en raisonnant par l'absurde (tout ce qui est possible d'arriver, arrive)
+
+# TC 01 :
+    Utiliser des valeurs de username avec un espace a la fin : (martin ) au lieux de (martin)
+    Resultat : l'espace en plus doit etre effacer et l'utilisateur doit pouvoir se connecter.
+
+# TC 02 :
+    Verfication du format du code postal :
+    Resultat : un code postal composer de cinq chiffres
